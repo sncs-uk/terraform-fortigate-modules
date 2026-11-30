@@ -34,7 +34,5 @@ No modules.
 
 ## Outputs
 
-| Name | Description |
-| ---- | ----------- |
-| <a name="output_centralsnatmap"></a> [centralsnatmap](#output\_centralsnatmap) | n/a |
+No outputs.
 <!-- END_TF_DOCS -->
